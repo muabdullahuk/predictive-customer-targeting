@@ -1,0 +1,17 @@
+{
+  "records": 41188,
+  "holdout": 8238,
+  "budget": 1647,
+  "subscribers": 948,
+  "expected_random": 189.53,
+  "logistic": {
+    "captured": 418,
+    "lift": 2.205,
+    "average_precision": 0.3314
+  },
+  "tree": {
+    "captured": 403,
+    "lift": 2.126,
+    "average_precision": 0.3169
+  }
+}
