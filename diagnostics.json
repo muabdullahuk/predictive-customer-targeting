@@ -1,0 +1,166 @@
+{
+  "logistic": [
+    {
+      "contacts": 411,
+      "captured": 224
+    },
+    {
+      "contacts": 823,
+      "captured": 309
+    },
+    {
+      "contacts": 1235,
+      "captured": 366
+    },
+    {
+      "contacts": 1647,
+      "captured": 418
+    },
+    {
+      "contacts": 2059,
+      "captured": 465
+    },
+    {
+      "contacts": 2471,
+      "captured": 504
+    },
+    {
+      "contacts": 2883,
+      "captured": 544
+    },
+    {
+      "contacts": 3295,
+      "captured": 582
+    },
+    {
+      "contacts": 3707,
+      "captured": 611
+    },
+    {
+      "contacts": 4119,
+      "captured": 649
+    },
+    {
+      "contacts": 4530,
+      "captured": 690
+    },
+    {
+      "contacts": 4942,
+      "captured": 721
+    },
+    {
+      "contacts": 5354,
+      "captured": 753
+    },
+    {
+      "contacts": 5766,
+      "captured": 794
+    },
+    {
+      "contacts": 6178,
+      "captured": 815
+    },
+    {
+      "contacts": 6590,
+      "captured": 848
+    },
+    {
+      "contacts": 7002,
+      "captured": 879
+    },
+    {
+      "contacts": 7414,
+      "captured": 903
+    },
+    {
+      "contacts": 7826,
+      "captured": 924
+    },
+    {
+      "contacts": 8238,
+      "captured": 948
+    }
+  ],
+  "tree": [
+    {
+      "contacts": 411,
+      "captured": 238
+    },
+    {
+      "contacts": 823,
+      "captured": 309
+    },
+    {
+      "contacts": 1235,
+      "captured": 357
+    },
+    {
+      "contacts": 1647,
+      "captured": 403
+    },
+    {
+      "contacts": 2059,
+      "captured": 451
+    },
+    {
+      "contacts": 2471,
+      "captured": 493
+    },
+    {
+      "contacts": 2883,
+      "captured": 539
+    },
+    {
+      "contacts": 3295,
+      "captured": 585
+    },
+    {
+      "contacts": 3707,
+      "captured": 620
+    },
+    {
+      "contacts": 4119,
+      "captured": 656
+    },
+    {
+      "contacts": 4530,
+      "captured": 688
+    },
+    {
+      "contacts": 4942,
+      "captured": 712
+    },
+    {
+      "contacts": 5354,
+      "captured": 733
+    },
+    {
+      "contacts": 5766,
+      "captured": 761
+    },
+    {
+      "contacts": 6178,
+      "captured": 795
+    },
+    {
+      "contacts": 6590,
+      "captured": 826
+    },
+    {
+      "contacts": 7002,
+      "captured": 860
+    },
+    {
+      "contacts": 7414,
+      "captured": 883
+    },
+    {
+      "contacts": 7826,
+      "captured": 915
+    },
+    {
+      "contacts": 8238,
+      "captured": 948
+    }
+  ]
+}

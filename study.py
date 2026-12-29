@@ -20,7 +20,7 @@ def shortlist(scores, count):
     return pd.Series(scores).nlargest(count, keep='first').index
 
 
-def evaluate(df):
+def evaluate(df, diagnostics=None):
     frame = df.sample(frac=1, random_state=42).reset_index(drop=True)
     if not frame.y.isin(['yes', 'no']).all():
         raise ValueError('Invalid target')
@@ -40,6 +40,15 @@ def evaluate(df):
         pipeline = make_pipeline(prep, model)
         pipeline.fit(frame.iloc[:split][CAT+NUM], y.iloc[:split])
         scores = pipeline.predict_proba(frame.iloc[split:][CAT+NUM])[:, 1]
+        if diagnostics is not None:
+            # Stable order preserves the same tie rule as shortlist().
+            rank = pd.Series(scores).sort_values(ascending=False, kind="stable").index
+            cumulative = truth.loc[rank].cumsum().to_numpy()
+            diagnostics[name] = [
+                dict(contacts=k, captured=int(cumulative[k - 1]))
+                for k in sorted({max(1, len(truth) * pct // 100)
+                                 for pct in range(5, 101, 5)})
+            ]
         selected = truth.loc[shortlist(scores, budget)]
         results[name] = dict(captured=int(selected.sum()),
                              lift=round(selected.mean()/truth.mean(), 3),
