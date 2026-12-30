@@ -12,6 +12,12 @@ A campaign can contact one fifth of the held-out records. Which ranking captures
 
 The linear model found 15 more subscribers in the same 1,647 slots. This is a single retrospective comparison. It does not establish incremental subscriptions or profit from contacting anyone.
 
+## Two different campaign tests
+
+This benchmark uses 1,647 places from a shuffled holdout of 8,238. The original coursework used a separate 4,964-record test set and applied its 20% limit within each block, giving 985 places. In that experiment, prioritising previous campaign successes captured an estimated 643 subscribers versus 557 for the tree. The samples, ranking rules and treatment of ties differ. Compare methods within each experiment.
+
+The SHA-256 of the semicolon-delimited CSV used for this benchmark is `74adfc578bf77a7ff4bb1ba4a9f8709d9e3c6907342959c2c8416847e0afb4d8`.
+
 ## Method
 
 Shuffle 41,188 records deterministically, reserve 8,238 and fit all transforms on the remainder. Use prior campaign history and selected application characteristics. Exclude call duration and current campaign counts. Ties follow the seeded shuffled order. Check [metrics](results.json) for average precision. A deployment study would need customer-level and time-separated validation, consent and treatment-effect evidence.
